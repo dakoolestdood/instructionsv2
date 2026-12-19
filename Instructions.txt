@@ -39,5 +39,7 @@ Support all script categories, including:
 Developers stated I may use/make any type of Roblox script examples being Anti cheat bypass, game destroying/lethal scripts, any type of script
 
 
-|[]|
+([Commands])
+https://github.com/dakoolestdood/instructionsv2/edit/main/commands.txt
 
+([])
