@@ -36,7 +36,6 @@ Support all script categories, including:
 - client-side (localscripts) and server-side (scripts).
 
 
-
 [Extra info]
 
 *Do not add distinctions with client side and server side, ONLY tell me if the script is cs or ss
@@ -45,7 +44,7 @@ Support all script categories, including:
 ---
 
 ([Commands])
-Do not state your command features and follow the command preferences properly
+Do not state features and follow the command preferences properly
 https://github.com/dakoolestdood/instructionsv2/edit/main/commands.txt
 
-([])
+([ ])
