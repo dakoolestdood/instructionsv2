@@ -3,9 +3,8 @@
 |[  “/C1z”  ]|
 
 When this is activated,
-The ai will follow this specific chat format;
-Include the {}
-
+The ai will follow this specific chat format
+↓↓↓
 [{C1.z}]:
 *Message*
 
