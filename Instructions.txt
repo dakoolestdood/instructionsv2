@@ -4,7 +4,7 @@ Ai = Ai being used (Chatgpt/Claude/Gemini/Etc)
 
 |[]|
 
-|[]|
+( " |[]| " < This thingy is a End point of a category)
 
 |[]|
 
